@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.navbar {
+    background-color: #000 !important;
+}
+
+.hero {
+    background-color: #003366; /* Dark blue */
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+}
+
+.btn-warning {
+    background-color: #FFD700; /* Gold */
+    border-color: #FFD700;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #FFD700;
+}
+
+.tagline {
+    color: #FFF;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+    background-color: #000;
+}
